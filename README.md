@@ -1,10 +1,10 @@
 # Worship Lyrics: a scrolling lyrics view driven by ProPresenter 7
 
-> **Unofficial Windows version.** This is a modified copy of [Worship Lyrics by Josh Nassar](https://github.com/JoshNassar94/propresenter-lyrics), which is made for Mac. It adds a Windows app and French texts. It is not the official project, so please report Windows problems here, not to Josh.
+> **Unofficial Windows version.** This is a modified copy of [Worship Lyrics by Josh Nassar](https://github.com/JoshNassar94/propresenter-lyrics), which is made for Mac. It adds a Windows app and French texts. It is not the official project, so please don't report problems with this version to Josh.
 >
 > **Version Windows non officielle.** Ceci est une copie modifiée de [Worship Lyrics, de Josh Nassar](https://github.com/JoshNassar94/propresenter-lyrics), conçu pour Mac. Elle ajoute une application Windows et des textes en français.
 >
-> There is no Windows download yet: the installer still has to be tested on Windows. Until then, you can [build it yourself](#making-a-release).
+> **[Download for Windows / Télécharger pour Windows](https://github.com/ddrehoboth/propresenter-lyrics/releases/latest)**
 
 Worship Lyrics reads the live slide from ProPresenter and turns the song into a smooth scrolling lyrics view. It sends that view back into ProPresenter as a live video feed (NDI) with a transparent background. The live line is bright and sharp, sung lines fade away, and upcoming lines wait below. It follows the operator forward, backward and back to a repeated chorus.
 
@@ -22,7 +22,7 @@ Worship Lyrics reads the live slide from ProPresenter and turns the song into a 
 
 - A Mac with Apple Silicon (M1 or newer) or a 64-bit Windows PC, running ProPresenter 7.9.1 or newer
 - For Mac: `Worship-Lyrics-arm64.zip` from the [official release](https://github.com/JoshNassar94/propresenter-lyrics/releases/latest)
-- For Windows: `Worship-Lyrics-Setup.exe`, which you [build yourself](#making-a-release) for now
+- For Windows: `Worship-Lyrics-Setup.exe`, from [this project's latest release](https://github.com/ddrehoboth/propresenter-lyrics/releases/latest)
 
 ## 1. Install the app (once)
 
