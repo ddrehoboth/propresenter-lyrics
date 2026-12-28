@@ -1,8 +1,14 @@
 # Worship Lyrics: a scrolling lyrics view driven by ProPresenter 7
 
+> **Unofficial Windows version.** This is a modified copy of [Worship Lyrics by Josh Nassar](https://github.com/JoshNassar94/propresenter-lyrics), which is made for Mac. It adds a Windows app and French texts. It is not the official project, so please report Windows problems here, not to Josh.
+>
+> **Version Windows non officielle.** Ceci est une copie modifiée de [Worship Lyrics, de Josh Nassar](https://github.com/JoshNassar94/propresenter-lyrics), conçu pour Mac. Elle ajoute une application Windows et des textes en français.
+>
+> There is no Windows download yet: the installer still has to be tested on Windows. Until then, you can [build it yourself](#making-a-release).
+
 Worship Lyrics reads the live slide from ProPresenter and turns the song into a smooth scrolling lyrics view. It sends that view back into ProPresenter as a live video feed (NDI) with a transparent background. The live line is bright and sharp, sung lines fade away, and upcoming lines wait below. It follows the operator forward, backward and back to a repeated chorus.
 
-**[Download the latest release](https://github.com/JoshNassar94/propresenter-lyrics/releases/latest)** · **[Setup guide (PDF)](docs/Worship%20Lyrics%20Setup%20Guide.pdf)**
+**[Official Mac version](https://github.com/JoshNassar94/propresenter-lyrics/releases/latest)** · **[Mac setup guide (PDF)](docs/Worship%20Lyrics%20Setup%20Guide.pdf)**
 
 ![Worship Lyrics following a song in its three styles: scrolling column, 3D space and zoom tunnel](docs/media/demo.gif)
 
@@ -15,7 +21,8 @@ Worship Lyrics reads the live slide from ProPresenter and turns the song into a 
 ## What you need
 
 - A Mac with Apple Silicon (M1 or newer) or a 64-bit Windows PC, running ProPresenter 7.9.1 or newer
-- From the [latest release](https://github.com/JoshNassar94/propresenter-lyrics/releases/latest): `Worship-Lyrics-arm64.zip` for Mac, `Worship-Lyrics-Setup.exe` for Windows
+- For Mac: `Worship-Lyrics-arm64.zip` from the [official release](https://github.com/JoshNassar94/propresenter-lyrics/releases/latest)
+- For Windows: `Worship-Lyrics-Setup.exe`, which you [build yourself](#making-a-release) for now
 
 ## 1. Install the app (once)
 
@@ -98,7 +105,7 @@ Hover over any setting, or its **?**, to see what it does. Fonts must be install
 
 ## License
 
-Free to use, change and share under the [MIT License](LICENSE).
+Free to use, change and share under the [MIT License](LICENSE). The original work is Copyright (c) 2026 Josh Nassar.
 
 The Mac app includes the NDI® runtime, which is redistributed under its own license (`libndi_licenses.txt` inside the app) and isn't covered by the MIT License. NDI® is a registered trademark of Vizrt NDI AB.
 
